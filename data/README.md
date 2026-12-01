@@ -2,7 +2,7 @@
 
 | Arquivo | Origem | Papel |
 |---|---|---|
-| `caged_rs_202509_desligamentos.parquet` (1,3 MB) | `../obter_dados.py` | entrada do notebook: os 124.646 desligamentos no RS em setembro de 2025 (população inteira do recorte), 19 preditores, `tipo_desligamento` (só descritivo) e o target `pediu_demissao`. A amostra de 20.000 é sorteada no notebook (seção 1, semente 42) |
+| `caged_rs_202509_desligamentos.parquet` (1,3 MB) | `obter_dados.py` (raiz do repositório) | entrada do notebook: os 124.646 desligamentos no RS em setembro de 2025 (população inteira do recorte), 19 preditores, `tipo_desligamento` (só descritivo) e o target `pediu_demissao`. A amostra de 20.000 é sorteada no notebook (seção 1, semente 42) |
 
 O notebook lê o arquivo direto deste repositório:
 `https://raw.githubusercontent.com/LucasAzeved/ia004-desligamento-pedido-rs/main/data/caged_rs_202509_desligamentos.parquet`
