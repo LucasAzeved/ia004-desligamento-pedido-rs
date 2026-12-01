@@ -4,6 +4,14 @@ Trabalho final da disciplina IA004 (Aprendizado de Máquina Supervisionado, UFRG
 
 **Pergunta:** dado um desligamento com carteira assinada no Rio Grande do Sul, ele foi a pedido do trabalhador? Classificação binária, a partir de características do trabalhador, do vínculo e do empregador.
 
+## Links da entrega
+
+- **Notebook da Entrega Parcial (abrir no Colab):** https://colab.research.google.com/github/LucasAzeved/ia004-desligamento-pedido-rs/blob/main/entrega_parcial.ipynb
+- **Notebook no GitHub (com as saídas):** https://github.com/LucasAzeved/ia004-desligamento-pedido-rs/blob/main/entrega_parcial.ipynb
+- **Repositório (dados e script de obtenção):** https://github.com/LucasAzeved/ia004-desligamento-pedido-rs
+
+O notebook roda inteiro no Colab com "Executar tudo": os dados são lidos direto deste repositório, sem upload.
+
 ## Dados
 
 - **Fonte:** Ministério do Trabalho e Emprego, microdados não identificados do Novo CAGED, movimentações de setembro de 2025 (`CAGEDMOV202509`), no FTP do PDET (`ftp.mtps.gov.br`).
