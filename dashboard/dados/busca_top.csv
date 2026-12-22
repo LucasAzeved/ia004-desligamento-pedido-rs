@@ -1,0 +1,9 @@
+configuracao,auc_media,auc_dp
+"HistGradientBoosting | sem seleção | {'l2_regularization': 0.013, 'learning_rate': 0.087, 'max_iter': 200, 'max_leaf_nodes': 36, 'min_samples_leaf': 34}",0.6348093133158405,0.007191708952916903
+"HistGradientBoosting | sem seleção | {'l2_regularization': 0.063, 'learning_rate': 0.021, 'max_iter': 200, 'max_leaf_nodes': 21, 'min_samples_leaf': 28}",0.6340641962630671,0.007285658408876588
+"RandomForest | MI k = 60 | {'max_depth': 20, 'max_features': 'sqrt', 'min_samples_leaf': 5}",0.632300621912782,0.0065469190655677925
+"RandomForest | sem seleção | {'max_depth': None, 'max_features': 'sqrt', 'min_samples_leaf': 15}",0.6311026225852986,0.00969707430371269
+"RandomForest | MI k = 60 | {'max_depth': 20, 'max_features': 0.2, 'min_samples_leaf': 5}",0.6303425496853511,0.005868663437071393
+"RandomForest | sem seleção | {'max_depth': None, 'max_features': 0.3, 'min_samples_leaf': 11}",0.6302288663804624,0.005072760976850615
+"HistGradientBoosting | sem seleção | {'l2_regularization': 5.072, 'learning_rate': 0.117, 'max_iter': 500, 'max_leaf_nodes': 14, 'min_samples_leaf': 91}",0.6300429394755226,0.006788708563824208
+"HistGradientBoosting | sem seleção | {'l2_regularization': 0.016, 'learning_rate': 0.083, 'max_iter': 500, 'max_leaf_nodes': 32, 'min_samples_leaf': 68}",0.629642592447376,0.008082786335948937

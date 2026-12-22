@@ -6,8 +6,11 @@ Trabalho final da disciplina IA004 (Aprendizado de Máquina Supervisionado, UFRG
 
 ## Links da entrega
 
+- **Notebook da Entrega Final (abrir no Colab):** https://colab.research.google.com/github/LucasAzeved/ia004-desligamento-pedido-rs/blob/main/entrega_final.ipynb
+- **Notebook final no GitHub (com as saídas):** https://github.com/LucasAzeved/ia004-desligamento-pedido-rs/blob/main/entrega_final.ipynb
+- **Vídeo:** https://www.youtube.com/watch?v=afmIWr6iXO8
 - **Notebook da Entrega Parcial (abrir no Colab):** https://colab.research.google.com/github/LucasAzeved/ia004-desligamento-pedido-rs/blob/main/entrega_parcial.ipynb
-- **Notebook no GitHub (com as saídas):** https://github.com/LucasAzeved/ia004-desligamento-pedido-rs/blob/main/entrega_parcial.ipynb
+- **Notebook da parcial no GitHub (com as saídas):** https://github.com/LucasAzeved/ia004-desligamento-pedido-rs/blob/main/entrega_parcial.ipynb
 - **Repositório (dados e script de obtenção):** https://github.com/LucasAzeved/ia004-desligamento-pedido-rs
 
 O notebook roda inteiro no Colab com "Executar tudo": os dados são lidos direto deste repositório, sem upload.
@@ -28,6 +31,8 @@ O notebook lê o Parquet direto deste repositório e sorteia uma amostra estrati
 | `obter_dados.py` | documentação de como o Parquet foi gerado: baixa os microdados do FTP do MTE, confere o SHA-256, faz o recorte e troca os códigos pelos rótulos do dicionário oficial |
 | `data/` | o Parquet e a descrição das colunas |
 | `entrega_parcial.ipynb`, `entrega_final.ipynb` | os notebooks entregues (publicados ao fim de cada etapa) |
+| `model_card/model_card.pdf` | model card do modelo final, no formato de Mitchell et al. (2019) |
+| `dashboard/` | app em Streamlit com os resultados e um simulador de perfis; `dados/` traz os resultados agregados e o modelo salvos pelo notebook |
 
 ## Regerar os dados
 

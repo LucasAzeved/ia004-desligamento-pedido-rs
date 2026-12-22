@@ -1,0 +1,8 @@
+# Dashboard (Streamlit Community Cloud ou local). O scikit-learn precisa ser a mesma versão
+# que salvou dados/modelo_final.joblib (ver dados/resumo.json, campo "sklearn").
+streamlit[pdf]  # o extra traz o visualizador do st.pdf (aba Model card)
+plotly
+pandas
+numpy
+joblib
+scikit-learn==1.9.1

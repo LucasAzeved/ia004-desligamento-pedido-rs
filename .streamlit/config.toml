@@ -1,0 +1,6 @@
+# Tema claro fixo: os gráficos do dashboard usam fundo branco.
+[theme]
+base = "light"
+
+[browser]
+gatherUsageStats = false

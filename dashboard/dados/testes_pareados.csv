@@ -1,0 +1,3 @@
+Par,Diferença média de AUC,dp da diferença,Folds em que o 1º vence,Wilcoxon p,t corrigido (N-B) p,Razão de tempo de fit
+Votação soft × Gradient Boosting,0.0053,0.008,7 de 10,0.1309,0.1857,2.1
+Votação soft × Logistic Regression,0.0189,0.0089,10 de 10,0.002,0.0013,4.1

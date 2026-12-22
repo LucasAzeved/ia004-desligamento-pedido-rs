@@ -1,0 +1,16 @@
+atributo,colunas geradas,MI: mantidas (média),MI: folds (de 10),L1: mantidas (média),L1: folds (de 10)
+municipio,56.7,16.8,10,16.6,10
+ocupacao_subgrupo,27.0,10.9,10,12.3,10
+setor,16.9,9.3,10,8.9,10
+categoria,6.0,4.0,10,3.0,10
+raca_cor,6.0,3.9,10,3.9,10
+tamanho_estab,10.0,3.9,10,7.9,10
+unidade_salario,4.0,3.7,10,2.0,10
+sexo,2.0,2.0,10,1.0,10
+tipo_estab,3.0,1.8,10,1.0,9
+escolaridade,1.0,1.0,10,1.0,10
+idade,1.0,1.0,10,1.0,10
+salario,1.0,1.0,10,1.0,10
+horas_contratuais,1.0,0.7,7,1.0,10
+deficiencia,2.0,0.0,0,0.1,1
+trab_parcial,3.0,0.0,0,0.1,1

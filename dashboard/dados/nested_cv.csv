@@ -1,0 +1,6 @@
+fold,auc_roc,auc_pr,escolha
+1,0.6376412473959978,0.5446082399213246,"HistGradientBoosting | sem seleção | {'l2_regularization': 0.063, 'learning_rate': 0.021, 'max_iter': 200, 'max_leaf_nodes': 21, 'min_samples_leaf': 28}"
+2,0.6293663177833402,0.5217863513540335,"HistGradientBoosting | sem seleção | {'l2_regularization': 0.063, 'learning_rate': 0.021, 'max_iter': 200, 'max_leaf_nodes': 21, 'min_samples_leaf': 28}"
+3,0.6452325459555439,0.5349168568686793,"HistGradientBoosting | sem seleção | {'l2_regularization': 0.063, 'learning_rate': 0.021, 'max_iter': 200, 'max_leaf_nodes': 21, 'min_samples_leaf': 28}"
+4,0.640581465018685,0.5274474459394745,"HistGradientBoosting | sem seleção | {'l2_regularization': 0.063, 'learning_rate': 0.021, 'max_iter': 200, 'max_leaf_nodes': 21, 'min_samples_leaf': 28}"
+5,0.6130668005506938,0.5038609112823903,"RandomForest | MI k = 60 | {'max_depth': 20, 'max_features': 'sqrt', 'min_samples_leaf': 5}"

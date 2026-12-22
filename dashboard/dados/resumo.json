@@ -1,0 +1,23 @@
+{
+ "n_populacao": 124646,
+ "n_amostra": 20000,
+ "n_treino": 16000,
+ "n_teste": 4000,
+ "taxa_a_pedido": 0.40715,
+ "modelo": "HistGradientBoosting",
+ "configuracao": "HistGradientBoosting | sem seleção | {'l2_regularization': 0.013, 'learning_rate': 0.087, 'max_iter': 200, 'max_leaf_nodes': 36, 'min_samples_leaf': 34}",
+ "limiar": 0.4223354706137447,
+ "friedman_chi2": 63.49333333333334,
+ "friedman_p": 9.576037761021219e-11,
+ "matriz_confusao": [
+  [
+   1461,
+   910
+  ],
+  [
+   678,
+   951
+  ]
+ ],
+ "sklearn": "1.9.1"
+}

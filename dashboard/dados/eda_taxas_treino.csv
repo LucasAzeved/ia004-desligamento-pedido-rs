@@ -1,0 +1,69 @@
+atributo,categoria,n,taxa
+sexo,Homem,8585,0.37973209085614446
+sexo,Mulher,7415,0.43884018880647335
+raca_cor,Amarela,49,0.3673469387755102
+raca_cor,Branca,11491,0.41919763293011925
+raca_cor,Indígena,257,0.1245136186770428
+raca_cor,Não informada,94,0.1702127659574468
+raca_cor,Parda,2668,0.4070464767616192
+raca_cor,Preta,1441,0.37820957668285915
+deficiencia_bin,com deficiência,87,0.3563218390804598
+deficiencia_bin,sem deficiência,15913,0.4074027524665368
+faixa_etaria,25 a 39,6907,0.4159548284349211
+faixa_etaria,40 a 59,4265,0.3535756154747948
+faixa_etaria,60 ou mais,474,0.3291139240506329
+faixa_etaria,até 24,4354,0.45406522737712446
+faixa_salarial,"1 a 1,5 SM",9809,0.4214496890610664
+faixa_salarial,"1,5 a 2 SM",2536,0.3639589905362776
+faixa_salarial,2 a 3 SM,1134,0.3218694885361552
+faixa_salarial,3 a 5 SM,382,0.3769633507853403
+faixa_salarial,até 1 SM,1781,0.43964065131948343
+faixa_salarial,mais de 5 SM,238,0.3697478991596639
+escolaridade,5ª Completo Fundamental,240,0.32083333333333336
+escolaridade,6ª a 9ª Fundamental,1214,0.3319604612850082
+escolaridade,Analfabeto,52,0.36538461538461536
+escolaridade,Até 5ª Incompleto,312,0.28205128205128205
+escolaridade,Doutorado,10,0.6
+escolaridade,Fundamental Completo,1528,0.3736910994764398
+escolaridade,Mestrado,17,0.35294117647058826
+escolaridade,Médio Completo,8728,0.41040329972502293
+escolaridade,Médio Incompleto,1661,0.41420830824804333
+escolaridade,Pós-Graduação completa,147,0.5306122448979592
+escolaridade,Superior Completo,1176,0.467687074829932
+escolaridade,Superior Incompleto,915,0.48743169398907105
+setor,"Administração Pública, Defesa e Seguridade Social",18,0.6111111111111112
+setor,"Agricultura, Pecuária, Produção Florestal, Pesca e AqÜIcultura",593,0.3642495784148398
+setor,Alojamento e Alimentação,824,0.4441747572815534
+setor,"Artes, Cultura, Esporte e Recreação",138,0.36231884057971014
+setor,Atividades Administrativas e Serviços Complementares,1702,0.3719153936545241
+setor,"Atividades Financeiras, de Seguros e Serviços Relacionados",149,0.38926174496644295
+setor,Atividades Imobiliárias,58,0.3620689655172414
+setor,"Atividades Profissionais, Científicas e Técnicas",474,0.46624472573839665
+setor,"Comércio, Reparação de Veículos Automotores e Motocicletas",4080,0.4502450980392157
+setor,Construção,1054,0.32827324478178366
+setor,Educação,467,0.4668094218415418
+setor,Eletricidade e Gás,23,0.30434782608695654
+setor,Indústrias Extrativas,27,0.25925925925925924
+setor,Indústrias de Transformação,3946,0.38291941206284846
+setor,Informação e Comunicação,311,0.4887459807073955
+setor,Outras Atividades de Serviços,230,0.43478260869565216
+setor,Saúde Humana e Serviços Sociais,954,0.40041928721174
+setor,Serviços Domésticos,3,0.0
+setor,"Transporte, Armazenagem e Correio",832,0.4206730769230769
+setor,"Água, Esgoto, Atividades de Gestão de Resíduos e Descontaminação",117,0.23931623931623933
+categoria,Empregado - Aprendiz,411,0.43552311435523117
+categoria,Empregado - Contrato a termo firmado nos termos da Lei 9.601/1998,71,0.14084507042253522
+categoria,Empregado - Contrato de trabalho intermitente,180,0.5611111111111111
+categoria,"Empregado - Geral, inclusive o empregado público da administração direta ou indireta contratado pela CLT",15182,0.4073244631800817
+categoria,Empregado - Trabalhador rural por pequeno prazo da Lei 11.718/2008,15,0.0
+categoria,Trabalhador temporário - Contrato nos termos da Lei 6.019/1974,141,0.28368794326241137
+tamanho_estab,1000 ou Mais,1259,0.46068308181096107
+tamanho_estab,De 1 a 4,1598,0.3717146433041302
+tamanho_estab,De 10 a 19,2010,0.42388059701492536
+tamanho_estab,De 100 a 249,1980,0.4101010101010101
+tamanho_estab,De 20 a 49,2381,0.40907181856362873
+tamanho_estab,De 250 a 499,1170,0.4094017094017094
+tamanho_estab,De 5 a 9,1593,0.40991839296924043
+tamanho_estab,De 50 a 99,1627,0.43331284572833434
+tamanho_estab,De 500 a 999,1220,0.3139344262295082
+tamanho_estab,Zero,1162,0.41480206540447506

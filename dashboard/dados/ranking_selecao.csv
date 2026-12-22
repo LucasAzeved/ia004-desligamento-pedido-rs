@@ -1,0 +1,31 @@
+coluna,valor,metodo
+salario,0.02856037147058288,MI
+escolaridade,0.00402379905778405,MI
+idade,0.0038295394623455437,MI
+raca_cor_Indígena,0.0031554282290365606,MI
+sexo_Homem,0.001798893624811504,MI
+sexo_Mulher,0.001798893624811504,MI
+tamanho_estab_De 500 a 999,0.0015278695957291616,MI
+municipio_Rs-Santa Cruz do Sul,0.0014418597283773552,MI
+"setor_Comércio, Reparação de Veículos Automotores e Motocicletas",0.0013101853749963033,MI
+ocupacao_subgrupo_CBO 52,0.0012757805608603068,MI
+unidade_salario_Hora,0.001193952898788736,MI
+ocupacao_subgrupo_CBO 42,0.00118029947324029,MI
+municipio_Rs-Venancio Aires,0.0010198495040369022,MI
+ocupacao_subgrupo_CBO 72,0.0009615379099500929,MI
+setor_Construção,0.0009298614404430333,MI
+raca_cor_Indígena,-1.1277037312241263,L1 (coeficiente)
+categoria_Empregado - Contrato de trabalho intermitente,0.5194420867042334,L1 (coeficiente)
+"setor_Água, Esgoto, Atividades de Gestão de Resíduos e Descontaminação",-0.44191055568993665,L1 (coeficiente)
+municipio_Rs-Pelotas,-0.4220462169868713,L1 (coeficiente)
+municipio_Rs-Teutonia,0.4195265435496281,L1 (coeficiente)
+raca_cor_Não informada,-0.3916305168264764,L1 (coeficiente)
+municipio_Rs-Santa Cruz do Sul,-0.3898540295619391,L1 (coeficiente)
+municipio_Rs-Lajeado,0.361837195952803,L1 (coeficiente)
+municipio_Rs-Venancio Aires,-0.34855583992196537,L1 (coeficiente)
+municipio_Rs-Frederico Westphalen,0.33300588622415783,L1 (coeficiente)
+municipio_Rs-Erechim,0.3323146643708758,L1 (coeficiente)
+municipio_Rs-Garibaldi,0.3035632256271092,L1 (coeficiente)
+municipio_Rs-Rio Grande,-0.29916160023404004,L1 (coeficiente)
+tamanho_estab_De 1 a 4,-0.28655019118134856,L1 (coeficiente)
+municipio_Rs-Novo Hamburgo,-0.2789173722428128,L1 (coeficiente)
