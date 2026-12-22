@@ -119,7 +119,8 @@ st.caption(
     f"(scikit-learn {R['sklearn']})")
 
 abas = st.tabs(["1. Problema", "2. Dados", "3. Pipeline", "4. Comparação", "5. Otimização",
-                "6. Teste", "7. Equidade", "8. Conclusão", "Model card", "Simulador"])
+                "6. Teste", "7. Equidade", "8. Conclusão", "Vídeo", "Model card",
+                "Simulador"])
 
 # ------------------------------------------------------------------ 1. Problema
 with abas[0]:
@@ -432,8 +433,14 @@ with abas[7]:
         "- Tratamento desigual por sexo e idade no limiar único.\n"
         "- **Uso:** só estudos agregados. Não usar para decidir sobre pessoas.")
 
-# ------------------------------------------------------------------ Simulador
+# ------------------------------------------------------------------ Vídeo
 with abas[8]:
+    st.subheader("Vídeo de apresentação")
+    # Na largura inteira o player passaria da altura da tela: a coluna do meio o mantém visível.
+    st.columns([1, 4, 1])[1].video("https://www.youtube.com/watch?v=afmIWr6iXO8")
+
+# ------------------------------------------------------------------ Model card
+with abas[9]:
     # O PDF entregue é a fonte de verdade: o app só o exibe, sem copiar o texto. O caminho
     # model_card/model_card.pdf é o mesmo no repositório de trabalho e no público (publicar.py),
     # então o app o encontra localmente e no deploy, que clona o repositório.
@@ -445,7 +452,8 @@ with abas[8]:
     else:
         st.info(f"Model card não encontrado em `{PDF_CARD.relative_to(PDF_CARD.parents[2])}`.")
 
-with abas[9]:
+# ------------------------------------------------------------------ Simulador
+with abas[10]:
     st.subheader("Simulador de perfis")
     st.warning(
         "Ferramenta para **explorar perfis**, não para decidir sobre pessoas. O modelo tem sinal "
