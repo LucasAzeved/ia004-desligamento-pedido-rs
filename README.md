@@ -9,6 +9,7 @@ Trabalho final da disciplina IA004 (Aprendizado de Máquina Supervisionado, UFRG
 - **Notebook da Entrega Final (abrir no Colab):** https://colab.research.google.com/github/LucasAzeved/ia004-desligamento-pedido-rs/blob/main/entrega_final.ipynb
 - **Notebook final no GitHub (com as saídas):** https://github.com/LucasAzeved/ia004-desligamento-pedido-rs/blob/main/entrega_final.ipynb
 - **Vídeo:** https://www.youtube.com/watch?v=afmIWr6iXO8
+- **Apresentação interativa (Streamlit):** https://ia004-desligamento-pedido-rs.streamlit.app. Percorre o projeto do problema às conclusões, com gráficos interativos e o model card, e traz um **simulador**: monte um perfil de desligamento e veja a probabilidade estimada de ter sido a pedido. O simulador serve para explorar o modelo, não para decidir sobre pessoas.
 - **Notebook da Entrega Parcial (abrir no Colab):** https://colab.research.google.com/github/LucasAzeved/ia004-desligamento-pedido-rs/blob/main/entrega_parcial.ipynb
 - **Notebook da parcial no GitHub (com as saídas):** https://github.com/LucasAzeved/ia004-desligamento-pedido-rs/blob/main/entrega_parcial.ipynb
 - **Repositório (dados e script de obtenção):** https://github.com/LucasAzeved/ia004-desligamento-pedido-rs
